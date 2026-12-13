@@ -88,6 +88,7 @@ All actions have simple labels next to them naming them and explaining what they
 ## Game Art
 
 (Key assets, how they are being developed.  Intended style.)
+
 Intended style is pixel art. Dice and die-type symbols are non-diegetic, and have bright, contrasting colors to pop out from the fantasy world in the background (which does not exist yet)
 
 Source: [cs.unc.edu](http://wwwx.cs.unc.edu/Courses/comp585-s11/585GameDesignDocumentTemplate.docx)
