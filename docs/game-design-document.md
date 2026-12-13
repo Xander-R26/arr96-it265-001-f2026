@@ -42,6 +42,7 @@ Certain slots will only accept certain kinds of dice, or certain numbers. Genera
 #### Objects
 
 (How to pick them up and move them?)
+
 The dice have a simple drag-and-drop system which will snap them into a nearby dice slot or back to their original position if a slot is not available
 #### Actions
 
@@ -56,6 +57,7 @@ The majority of ways to gain points rely on having resources. Resources start at
 ### Game Options
 
 (What are the options and how do they affect gameplay and mechanics?)
+
 Players may decide how many turns they want the game to last before starting (between 5 and 50). This gives certain actions more value in some games than in others, and allows for variable game length.
 
 ## The Story, Setting, and Character
@@ -63,6 +65,7 @@ Players may decide how many turns they want the game to last before starting (be
 ### Story and Narrative
 
 (Includes back story, plot elements, game progression, and cut scenes.  Cut scenes descriptions include the actors, the setting, and the storyboard or script.)
+
 Minimal. Players are monarchs, their kingdoms are new, they are trying to be famous. Further development could introduce a more in depth story, but for now it is all very abstract
 ### Game World
 Basic fantasy medieval world. kinda Song of Ice and Fire vibes
